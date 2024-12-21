@@ -17,7 +17,7 @@ En participant au développement du bot, tu peux :
 - Crée une branche pour tes changements  
 - Installe les dépendances du projet en exécutant :  
 ```bash
-sudo npm install
+npm install
 ```  
 
 ### **3️⃣ Configurer le `.gitignore`**  
