@@ -1,5 +1,3 @@
-# 🤖 Bot Discord - Djidjeyland  
-
 Bienvenue dans l’espace dédié au **Bot Discord Djidjeyland** ! Ce bot a été conçu pour offrir une expérience conviviale, amusante et pratique aux membres du serveur Discord **Djidjeyland**, tout en reflétant son ambiance décontractée et communautaire.  
 
 ## 🌟 **Qu’est-ce que ce bot ?**  
