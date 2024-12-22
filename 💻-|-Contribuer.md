@@ -20,28 +20,22 @@ En participant au développement du bot, tu peux :
 npm install
 ```  
 
-### **3️⃣ Configurer le `.gitignore`**  
-Pour s'assurer que les fichiers ignorés par le projet soient pris en compte correctement, exécute cette commande :  
-```bash
-git config --global core.excludesFile ".github/.gitignore"
-```  
-
-### **4️⃣ Préparer le fichier de configuration**  
+### **3️⃣ Préparer le fichier de configuration**  
 - Copie le fichier `config-exemple.json` en `config.json`  
 - Ouvre le fichier `config.json` et remplace les valeurs par celles correspondant à ton environnement  
   > ⚠️ **Attention :** Ne partage jamais publiquement ton fichier `config.json` ou les infos qu'il contient !  
 
-### **5️⃣ Apporter tes modifications**  
+### **4️⃣ Apporter tes modifications**  
 Apporte les modifications nécessaires dans le code  
 
-### **6️⃣ Tester tes modifications**  
+### **5️⃣ Tester tes modifications**  
 Avant de proposer tes changements, assure-toi qu’ils fonctionnent correctement et qu’ils n’introduisent pas de bugs  
 
-### **7️⃣ Proposer une Pull Request (PR)**  
+### **6️⃣ Proposer une Pull Request (PR)**  
 - Une fois tes modifications terminées, pousse-les sur GitHub  
 - Va sur la page de ton fork sur GitHub et clique sur **Pull Request**  
 
-### **8️⃣ Discuter et collaborer**  
+### **7️⃣ Discuter et collaborer**  
 Ton PR sera examiné, et des retours pourraient t’être donnés pour peaufiner ton code. Une fois validé, tes modifications seront intégrées au projet principal !  
 
 ## **📜 Règles de contribution**  
